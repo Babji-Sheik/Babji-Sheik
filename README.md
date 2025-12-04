@@ -80,7 +80,7 @@ AI workflows running in live enterprise environments
 
 🌐 Let’s Connect!
 
-🔗 GitHub: https://github.com/babjisheik
+🔗 GitHub: https://github.com/Babji-Sheik
 
 📝 Blog: https://dev.to/babjisheik
 
