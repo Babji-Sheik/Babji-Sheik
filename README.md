@@ -4,8 +4,6 @@ Full-Stack Engineer • AI Integrations • Salesforce Flows & Apex • Node.js 
 
 👨‍💻 About Me
 
-🔹 Full-Stack & Integration Engineer with 5+ years of experience building scalable systems using React, Node.js, Python, SQL, ETL pipelines, and enterprise-level integrations.
-
 🔹 Strong focus on system design, automation, performance optimization, API engineering, and event-driven workflows.
 
 🔹 Deep experience building Salesforce integrations — including Custom Objects, Flows, Apex, REST services, Outbound Webhooks, Zapier/Make, and n8n automation.
